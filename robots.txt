@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cgzrestoration.com/sitemap.xml
